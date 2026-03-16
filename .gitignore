@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+instance/
+*.sqlite3
+.vscode/
+.DS_Store
+.envrc

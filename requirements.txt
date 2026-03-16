@@ -1,0 +1,9 @@
+Flask==2.3.2                # Framework web  
+PyYAML==6.0.1                # Pour lire YAML  
+requests==2.31.0           
+cachetools==5.4.0          # Cache mémoire avec TTL  
+gunicorn==20.1.0           # Serveur WSGI pour prod (optionnel)  
+pytest==7.4.0              # Framework de test  
+pytest-flask==1.2.0        # Outils spécifiques pour tester Flask  
+azure-storage-blob==12.19.1
+Werkzeug==2.3.7
