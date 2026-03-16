@@ -44,4 +44,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/dly-esaip/ProjetCloudComputing:latest
+          tags: ghcr.io/dly-esaip/testcloud:latest
